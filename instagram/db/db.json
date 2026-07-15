@@ -1,0 +1,144 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/p4.jpg"
+      },
+      "image": "src/assets/OIP (1).webp",
+      "location": "New York, USA",
+      "caption": "Sunset vibes 🌇",
+      "likes": 1243,
+      "comments": [
+        {
+          "user": "emma_watson",
+          "comment": "This is beautiful 😍",
+          "timeAgo": "1h"
+        },
+        {
+          "user": "mike",
+          "comment": "Love this place!",
+          "timeAgo": "45m"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "lal sri santh",
+        "profile_pic": "src/assets/p3.jpg"
+      },
+      "image": "src/assets/img3.jpg",
+      "location": "New York, USA",
+      "caption": "swam will be swam no matter 🌇",
+      "likes": 1243,
+      "comments": [
+        {
+          "user": "hemma_emma",
+          "comment": "This is truth fact 😍",
+          "timeAgo": "1h"
+        },
+        {
+          "user": "mike",
+          "comment": "Love this place!",
+          "timeAgo": "45m"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "arafatrh",
+        "profile_pic": "src/assets/p4.jpg"
+      },
+      "image": "src/assets/img4.webp",
+      "location": "New York, USA",
+      "caption": "Sunset vibes 🌇",
+      "likes": 1243,
+      "comments": [
+        {
+          "user": "unknown",
+          "comment": "This is beautiful 😍",
+          "timeAgo": "1h"
+        },
+        {
+          "user": "mike",
+          "comment": "Love this place!",
+          "timeAgo": "45m"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "sivi33333",
+    "profile_pic": "src/assets/p4.jpg"
+  },
+  "suggestion": [
+    {
+      "id": "101",
+      "username": "john_doe",
+      "profile_pic": "src/assets/p4.jpg"
+    },
+    {
+      "id": "102",
+      "username": "lal sri santh",
+      "profile_pic": "src/assets/p3.jpg"
+    },
+    {
+      "id": "103",
+      "username": "arafatrh",
+      "profile_pic": "src/assets/p4.jpg"
+    },
+    {
+      "id": "104",
+      "username": "sivanesh",
+      "profile_pic": "src/assets/p4.jpg"
+    },
+    {
+      "id": "105",
+      "username": "magesh",
+      "profile_pic": "src/assets/p4.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/p3.jpg"
+      },
+      "image": "/src/assets/story1.png",
+      "location": "New York, USA"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "lal sri santh",
+        "profile_pic": "src/assets/p2.webp"
+      },
+      "image": "/src/assets/story2.jpg",
+      "location": "New York, USA"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "arafatrh",
+        "profile_pic": "src/assets/p3.jpg"
+      },
+      "image": " /src/assets/story3.webp",
+      "location": "New York, USA"
+    }
+  ],
+  "followers": []
+}

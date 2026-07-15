@@ -1,0 +1,118 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    
+    
+    margin-left: opx;
+    height: 5000px;
+  }
+  .left{
+    width: 25%;
+  
+  }
+  .middle{
+    width: 50%;
+    
+  
+  }
+  .right{
+  width: 25%;
+  }
+  .logo-text{
+    width: 100px;
+  }
+  .bi{
+    margin-right: 10px;
+  }
+  .sidebar1,.sidebar2{
+    display: flex;
+    flex-direction: column;
+    
+    gap: 20px;
+    
+    }
+    .sidebar2{
+        position: fixed;
+        bottom: 0px;
+        margin-bottom: 15px;
+    }
+  .stories{
+    
+    height: 70px;
+  }
+  .dp{
+    border-radius: 50%;
+    height: 20px;
+    margin-top: 6px;
+    margin-right: 5px;
+  }
+  .image{
+    width:300px;
+  }
+  .comment{
+    
+  }
+  .post{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+  .boxpost{
+    display: flex;
+    justify-content: center;
+  }
+  .suggestions .dp{
+    margin-top: 0px;
+
+  }
+  .suggestions h5{
+    font-size: 16px;
+  }
+  .you{display: flex;
+
+  }
+  .you b{
+    margin-left: 44px;
+  }
+  .suggestions{
+
+    margin: 20px;
+    width: 80%;
+  }
+  .castle{
+    color: rgb(102, 0, 255);
+    margin-inline-start: auto;
+    
+  }
+  .cir-border{
+    width: 45px;
+    height: 45px;
+    border-radius:50%;
+    align-items: center;
+    justify-content: center;
+    background-color: linear-gradient(45deg,#ff00ff,#ff6600,#ffcc00);
+  }
+.stdp{
+  border-radius: 50% !important;
+  width: 40px;
+}
+.story{
+  display: flex;
+  height: 70px;
+  padding: 10px;
+}
+.trucncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sty1{
+  
+    height: 100vh !important;
+  
+  
+}
+.profile{
+  border-radius: 50%;
+  width: 100px;
+  height: 50px;
+}
